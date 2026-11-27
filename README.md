@@ -1,4 +1,4 @@
-<to do>
+
 To download the data follow the code below:
 import kagglehub
 # Download latest version
